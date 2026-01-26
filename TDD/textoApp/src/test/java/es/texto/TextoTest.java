@@ -35,7 +35,7 @@ class TextoTest {
         int longitud = texto.longitud();
         assertEquals(longitudEsperada, longitud, "La longitud inicial debe ser 0");
     }
-/*
+
     @Test
     @DisplayName("Constructor(maxLongitud): lanza excepción si maxLongitud <= 0 (mensaje comprobado)")
     void constructorSoloMax_maxInvalido_lanzaExcepcion() {
@@ -52,7 +52,7 @@ class TextoTest {
         String mensajeNeg = exNeg.getMessage();
         assertEquals(mensajeEsperadoNeg, mensajeNeg, "Mensaje de error incorrecto para maxLongitud<0");
     }
-
+    
     @Test
     @DisplayName("Constructor(contenidoInicial, maxLongitud): inicializa contenido y longitud correctamente")
     void constructorConContenido_inicializaCorrectamente() {
@@ -66,7 +66,7 @@ class TextoTest {
         int longitud = t2.longitud();
         assertEquals(longitudEsperada, longitud, "La longitud debe coincidir con el contenido inicial");
     }
-
+    
     @Test
     @DisplayName("Constructor(contenidoInicial, maxLongitud): lanza excepción si contenidoInicial es null")
     void constructorConContenido_null_lanzaExcepcion() {
@@ -77,7 +77,7 @@ class TextoTest {
         String mensaje = ex.getMessage();
         assertEquals(mensajeEsperado, mensaje, "Mensaje de error incorrecto para contenidoInicial null");
     }
- 
+    
     @Test
     @DisplayName("Constructor(contenidoInicial, maxLongitud): lanza excepción si contenidoInicial supera maxLongitud")
     void constructorConContenido_superaMax_lanzaExcepcion() {
@@ -88,7 +88,7 @@ class TextoTest {
         String mensaje = ex.getMessage();
         assertEquals(mensajeEsperado, mensaje, "Mensaje de error incorrecto cuando el contenido inicial excede el máximo");
     }
-   
+  
     @Test
     @DisplayName("Constructor(contenidoInicial, maxLongitud): lanza excepción si maxLongitud <= 0 (mensaje comprobado)")
     void constructorConContenido_maxInvalido_lanzaExcepcion() {
@@ -104,7 +104,7 @@ class TextoTest {
     // AÑADIR CARACTERES (final)
     // -------------------------
 
-    /**  @Test
+      @Test
     @DisplayName("anadirFinal(char): añade al final si hay espacio y devuelve true")
     void anadirFinal_char_conEspacio_devuelveTrue() {
         boolean resultadoEsperado = true;
@@ -119,7 +119,7 @@ class TextoTest {
         int longitud = texto.longitud();
         assertEquals(longitudEsperada, longitud, "La longitud debe incrementarse tras añadir un carácter");
     }
-
+  /*
     @Test
     @DisplayName("anadirFinal(char): si está lleno no modifica y devuelve false")
     void anadirFinal_char_sinEspacio_devuelveFalse() {

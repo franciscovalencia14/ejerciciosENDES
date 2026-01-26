@@ -17,14 +17,43 @@ Debe poder indicar cuántas vocales (mayúsculas y minúsculas) contiene el text
  */
 public class Texto {
 
+	
 	private int maxLongitud;
 	private String contenido;
 	
 	public Texto(int maxLongitud) {
-		if(maxLongitud<=0)
-			throw new IllegalArgumentException("maxLongitud debe ser > 0");
+		if (maxLongitud <= 0) 
+            throw new IllegalArgumentException("maxLongitud debe ser > 0");
 		this.maxLongitud = maxLongitud;
 		this.contenido = "";
+		
+	}
+	
+	public Texto(String contenido, int maxLongitud) {
+		if (maxLongitud <= 0) 
+            throw new IllegalArgumentException("maxLongitud debe ser > 0");
+		
+		if(contenido == null) 
+			throw new IllegalArgumentException("contenidoInicial no puede ser null");
+		
+		if(contenido.length()> maxLongitud)
+			throw new IllegalArgumentException("contenidoInicial supera maxLongitud");
+		
+		
+		
+		this.contenido = contenido; 
+		this.maxLongitud = maxLongitud; 
+		
+	}
+
+	public String getContenido() {
+		// TODO Auto-generated method stub
+		return contenido;
+	}
+	
+	public int longitud() {
+		// TODO Auto-generated method stub
+		return contenido.length();
 	}
 
 
